@@ -1,0 +1,24 @@
+{
+  "id": "cat-proposals",
+  "name": "猫猫改进提议箱",
+  "version": "1.0.0",
+  "description": "严格只提不改的改进提议箱：提供随包 MCP 插件（submit_proposal / get_my_proposals）、管理员内嵌审阅面板、/提议状态 快捷指令及唤醒回执轻提醒，绝不自动修改配置、人设或代码。",
+  "module": "ops",
+  "capsuleId": "cat-proposals",
+  "capsuleLabel": "猫猫改进提议箱",
+  "tags": [
+    "提议箱",
+    "审阅面板",
+    "MCP",
+    "只提不改"
+  ],
+  "author": "C0rn",
+  "license": "MIT",
+  "api": 1,
+  "minPluginVersion": "4.1.6",
+  "requires": [],
+  "capabilities": [
+    "filesystem"
+  ],
+  "homepage": ""
+}
